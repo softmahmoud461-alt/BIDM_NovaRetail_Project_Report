@@ -1,0 +1,347 @@
+{
+  "etl_summary": {
+    "initial_raw_rows": 4825,
+    "duplicates_removed": 25,
+    "missing_discounts_imputed": 53,
+    "clean_fact_rows": 4800,
+    "dim_date_rows": 730,
+    "dim_customer_rows": 599,
+    "dim_product_rows": 20,
+    "dim_region_rows": 4
+  },
+  "operations": {
+    "1_Slice": {
+      "description": "Slice on Year = 2025: Total Revenue, Profit, and Orders by Product Category.",
+      "sql": "SELECT p.category,\n                       COUNT(f.transaction_id) AS total_orders,\n                       ROUND(SUM(f.net_revenue), 2) AS total_revenue,\n                       ROUND(SUM(f.profit), 2) AS total_profit\n                FROM fact_sales f\n                JOIN dim_date d ON f.date_key = d.date_key\n                JOIN dim_product p ON f.product_key = p.product_key\n                WHERE d.year = 2025\n                GROUP BY p.category\n                ORDER BY total_revenue DESC;",
+      "rows": [
+        {
+          "category": "Home Appliances",
+          "total_orders": 551,
+          "total_revenue": 4238405.0,
+          "total_profit": 1337305.0
+        },
+        {
+          "category": "Furniture",
+          "total_orders": 520,
+          "total_revenue": 2883758.5,
+          "total_profit": 878718.5
+        },
+        {
+          "category": "Electronics",
+          "total_orders": 625,
+          "total_revenue": 2713999.0,
+          "total_profit": 821249.0
+        },
+        {
+          "category": "Apparel",
+          "total_orders": 539,
+          "total_revenue": 1159044.5,
+          "total_profit": 486594.5
+        },
+        {
+          "category": "Home & Living",
+          "total_orders": 350,
+          "total_revenue": 341694.0,
+          "total_profit": 148374.0
+        }
+      ]
+    },
+    "2_Dice": {
+      "description": "Dice on Region IN ('Greater Cairo', 'Alexandria & Delta') AND Category = 'Electronics' AND Year = 2025.",
+      "sql": "SELECT r.region_name,\n                       d.quarter,\n                       COUNT(f.transaction_id) AS orders,\n                       ROUND(SUM(f.net_revenue), 2) AS net_revenue,\n                       ROUND(SUM(f.profit), 2) AS profit\n                FROM fact_sales f\n                JOIN dim_date d ON f.date_key = d.date_key\n                JOIN dim_product p ON f.product_key = p.product_key\n                JOIN dim_region r ON f.region_key = r.region_key\n                WHERE r.region_name IN ('Greater Cairo', 'Alexandria & Delta')\n                  AND p.category = 'Electronics'\n                  AND d.year = 2025\n                GROUP BY r.region_name, d.quarter\n                ORDER BY r.region_name, d.quarter;",
+      "rows": [
+        {
+          "region_name": "Alexandria & Delta",
+          "quarter": "Q1",
+          "orders": 41,
+          "net_revenue": 129811.0,
+          "profit": 42481.0
+        },
+        {
+          "region_name": "Alexandria & Delta",
+          "quarter": "Q2",
+          "orders": 45,
+          "net_revenue": 231604.0,
+          "profit": 74414.0
+        },
+        {
+          "region_name": "Alexandria & Delta",
+          "quarter": "Q3",
+          "orders": 48,
+          "net_revenue": 234529.0,
+          "profit": 65969.0
+        },
+        {
+          "region_name": "Alexandria & Delta",
+          "quarter": "Q4",
+          "orders": 41,
+          "net_revenue": 134801.0,
+          "profit": 41891.0
+        },
+        {
+          "region_name": "Greater Cairo",
+          "quarter": "Q1",
+          "orders": 42,
+          "net_revenue": 169751.0,
+          "profit": 51961.0
+        },
+        {
+          "region_name": "Greater Cairo",
+          "quarter": "Q2",
+          "orders": 42,
+          "net_revenue": 134076.0,
+          "profit": 43266.0
+        },
+        {
+          "region_name": "Greater Cairo",
+          "quarter": "Q3",
+          "orders": 30,
+          "net_revenue": 121889.0,
+          "profit": 39609.0
+        },
+        {
+          "region_name": "Greater Cairo",
+          "quarter": "Q4",
+          "orders": 39,
+          "net_revenue": 184519.0,
+          "profit": 55439.0
+        }
+      ]
+    },
+    "3_Roll_Up": {
+      "description": "Roll-Up from Sub-Category/Quarter up to Category & Year level.",
+      "sql": "SELECT d.year,\n                       p.category,\n                       SUM(f.quantity) AS units_sold,\n                       ROUND(SUM(f.net_revenue), 2) AS net_revenue,\n                       ROUND(SUM(f.profit), 2) AS total_profit\n                FROM fact_sales f\n                JOIN dim_date d ON f.date_key = d.date_key\n                JOIN dim_product p ON f.product_key = p.product_key\n                GROUP BY d.year, p.category\n                ORDER BY d.year, net_revenue DESC;",
+      "rows": [
+        {
+          "year": 2024,
+          "category": "Home Appliances",
+          "units_sold": 872,
+          "net_revenue": 3250460.0,
+          "total_profit": 1043760.0
+        },
+        {
+          "year": 2024,
+          "category": "Furniture",
+          "units_sold": 903,
+          "net_revenue": 2818846.5,
+          "total_profit": 828526.5
+        },
+        {
+          "year": 2024,
+          "category": "Electronics",
+          "units_sold": 1119,
+          "net_revenue": 2619082.0,
+          "total_profit": 788382.0
+        },
+        {
+          "year": 2024,
+          "category": "Apparel",
+          "units_sold": 907,
+          "net_revenue": 976775.5,
+          "total_profit": 404585.5
+        },
+        {
+          "year": 2024,
+          "category": "Home & Living",
+          "units_sold": 660,
+          "net_revenue": 279213.5,
+          "total_profit": 121273.5
+        },
+        {
+          "year": 2025,
+          "category": "Home Appliances",
+          "units_sold": 1152,
+          "net_revenue": 4238405.0,
+          "total_profit": 1337305.0
+        },
+        {
+          "year": 2025,
+          "category": "Furniture",
+          "units_sold": 1049,
+          "net_revenue": 2883758.5,
+          "total_profit": 878718.5
+        },
+        {
+          "year": 2025,
+          "category": "Electronics",
+          "units_sold": 1253,
+          "net_revenue": 2713999.0,
+          "total_profit": 821249.0
+        },
+        {
+          "year": 2025,
+          "category": "Apparel",
+          "units_sold": 1080,
+          "net_revenue": 1159044.5,
+          "total_profit": 486594.5
+        },
+        {
+          "year": 2025,
+          "category": "Home & Living",
+          "units_sold": 772,
+          "net_revenue": 341694.0,
+          "total_profit": 148374.0
+        }
+      ]
+    },
+    "4_Drill_Down": {
+      "description": "Drill-Down from Electronics Category into Sub-Categories across 2025 Quarters.",
+      "sql": "SELECT p.sub_category,\n                       d.quarter,\n                       COUNT(f.transaction_id) AS orders,\n                       ROUND(SUM(f.net_revenue), 2) AS net_revenue,\n                       ROUND(AVG(f.discount_pct) * 100, 1) AS avg_discount_pct\n                FROM fact_sales f\n                JOIN dim_date d ON f.date_key = d.date_key\n                JOIN dim_product p ON f.product_key = p.product_key\n                WHERE p.category = 'Electronics' AND d.year = 2025\n                GROUP BY p.sub_category, d.quarter\n                ORDER BY p.sub_category, d.quarter;",
+      "rows": [
+        {
+          "sub_category": "Accessories",
+          "quarter": "Q1",
+          "orders": 30,
+          "net_revenue": 28314.0,
+          "avg_discount_pct": 6.7
+        },
+        {
+          "sub_category": "Accessories",
+          "quarter": "Q2",
+          "orders": 32,
+          "net_revenue": 34008.0,
+          "avg_discount_pct": 7.8
+        },
+        {
+          "sub_category": "Accessories",
+          "quarter": "Q3",
+          "orders": 31,
+          "net_revenue": 33514.0,
+          "avg_discount_pct": 9.2
+        },
+        {
+          "sub_category": "Accessories",
+          "quarter": "Q4",
+          "orders": 34,
+          "net_revenue": 30368.0,
+          "avg_discount_pct": 7.2
+        },
+        {
+          "sub_category": "Audio",
+          "quarter": "Q1",
+          "orders": 60,
+          "net_revenue": 169015.0,
+          "avg_discount_pct": 8.4
+        },
+        {
+          "sub_category": "Audio",
+          "quarter": "Q2",
+          "orders": 68,
+          "net_revenue": 209770.0,
+          "avg_discount_pct": 5.4
+        },
+        {
+          "sub_category": "Audio",
+          "quarter": "Q3",
+          "orders": 66,
+          "net_revenue": 178695.0,
+          "avg_discount_pct": 7.7
+        },
+        {
+          "sub_category": "Audio",
+          "quarter": "Q4",
+          "orders": 65,
+          "net_revenue": 203115.0,
+          "avg_discount_pct": 9.4
+        },
+        {
+          "sub_category": "Displays",
+          "quarter": "Q1",
+          "orders": 23,
+          "net_revenue": 189100.0,
+          "avg_discount_pct": 6.3
+        },
+        {
+          "sub_category": "Displays",
+          "quarter": "Q2",
+          "orders": 22,
+          "net_revenue": 241560.0,
+          "avg_discount_pct": 8.0
+        },
+        {
+          "sub_category": "Displays",
+          "quarter": "Q3",
+          "orders": 23,
+          "net_revenue": 306525.0,
+          "avg_discount_pct": 8.3
+        },
+        {
+          "sub_category": "Displays",
+          "quarter": "Q4",
+          "orders": 31,
+          "net_revenue": 331230.0,
+          "avg_discount_pct": 7.3
+        },
+        {
+          "sub_category": "Wearables",
+          "quarter": "Q1",
+          "orders": 30,
+          "net_revenue": 198650.0,
+          "avg_discount_pct": 8.0
+        },
+        {
+          "sub_category": "Wearables",
+          "quarter": "Q2",
+          "orders": 35,
+          "net_revenue": 178350.0,
+          "avg_discount_pct": 7.4
+        },
+        {
+          "sub_category": "Wearables",
+          "quarter": "Q3",
+          "orders": 34,
+          "net_revenue": 172695.0,
+          "avg_discount_pct": 6.3
+        },
+        {
+          "sub_category": "Wearables",
+          "quarter": "Q4",
+          "orders": 41,
+          "net_revenue": 209090.0,
+          "avg_discount_pct": 7.4
+        }
+      ]
+    },
+    "5_Pivot": {
+      "description": "Pivot (Cross-Tab) of Net Revenue by Product Category (rows) vs. Region (columns).",
+      "sql": "SELECT p.category,\n                       ROUND(SUM(CASE WHEN r.region_name = 'Greater Cairo' THEN f.net_revenue ELSE 0 END), 2) AS Greater_Cairo,\n                       ROUND(SUM(CASE WHEN r.region_name = 'Alexandria & Delta' THEN f.net_revenue ELSE 0 END), 2) AS Alex_Delta,\n                       ROUND(SUM(CASE WHEN r.region_name = 'Upper Egypt' THEN f.net_revenue ELSE 0 END), 2) AS Upper_Egypt,\n                       ROUND(SUM(CASE WHEN r.region_name = 'Canal & Sinai' THEN f.net_revenue ELSE 0 END), 2) AS Canal_Sinai\n                FROM fact_sales f\n                JOIN dim_product p ON f.product_key = p.product_key\n                JOIN dim_region r ON f.region_key = r.region_key\n                GROUP BY p.category\n                ORDER BY Greater_Cairo DESC;",
+      "rows": [
+        {
+          "category": "Home Appliances",
+          "Greater_Cairo": 1599980.0,
+          "Alex_Delta": 2252675.0,
+          "Upper_Egypt": 1943375.0,
+          "Canal_Sinai": 1692835.0
+        },
+        {
+          "category": "Furniture",
+          "Greater_Cairo": 1577844.0,
+          "Alex_Delta": 1640028.5,
+          "Upper_Egypt": 1354985.5,
+          "Canal_Sinai": 1129747.0
+        },
+        {
+          "category": "Electronics",
+          "Greater_Cairo": 1413608.0,
+          "Alex_Delta": 1444075.0,
+          "Upper_Egypt": 1385804.0,
+          "Canal_Sinai": 1089594.0
+        },
+        {
+          "category": "Apparel",
+          "Greater_Cairo": 489041.0,
+          "Alex_Delta": 619272.0,
+          "Upper_Egypt": 498793.0,
+          "Canal_Sinai": 528714.0
+        },
+        {
+          "category": "Home & Living",
+          "Greater_Cairo": 148938.5,
+          "Alex_Delta": 186535.0,
+          "Upper_Egypt": 139736.5,
+          "Canal_Sinai": 145697.5
+        }
+      ]
+    }
+  }
+}

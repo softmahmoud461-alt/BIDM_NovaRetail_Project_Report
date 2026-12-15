@@ -1,0 +1,600 @@
+customer_key,customer_id,segment,age_group,loyalty_tier,signup_year
+1,CUST-0001,Corporate,35-44,Silver,2022
+2,CUST-0002,Home Office,45-54,Gold,2022
+3,CUST-0003,Consumer,35-44,Bronze,2025
+4,CUST-0004,Consumer,35-44,Bronze,2022
+5,CUST-0005,Home Office,25-34,Silver,2025
+6,CUST-0006,Home Office,25-34,Gold,2023
+7,CUST-0007,Consumer,35-44,Bronze,2025
+8,CUST-0008,Consumer,25-34,Bronze,2022
+9,CUST-0009,Consumer,35-44,Silver,2023
+10,CUST-0010,Home Office,25-34,Gold,2025
+11,CUST-0011,Home Office,35-44,Bronze,2022
+12,CUST-0012,Consumer,45-54,Bronze,2024
+13,CUST-0013,Corporate,35-44,Gold,2022
+14,CUST-0014,Consumer,25-34,Silver,2024
+15,CUST-0015,Corporate,35-44,Silver,2023
+16,CUST-0016,Consumer,25-34,Silver,2023
+17,CUST-0017,Home Office,25-34,Bronze,2023
+18,CUST-0018,Corporate,45-54,Silver,2024
+19,CUST-0019,Consumer,18-24,Gold,2022
+20,CUST-0020,Corporate,25-34,Silver,2024
+21,CUST-0021,Consumer,25-34,Silver,2023
+22,CUST-0022,Corporate,18-24,Bronze,2022
+23,CUST-0023,Home Office,25-34,Platinum,2025
+24,CUST-0024,Corporate,25-34,Gold,2023
+25,CUST-0025,Consumer,25-34,Platinum,2023
+26,CUST-0026,Corporate,45-54,Bronze,2024
+27,CUST-0027,Corporate,35-44,Silver,2024
+28,CUST-0028,Consumer,18-24,Silver,2023
+29,CUST-0029,Consumer,35-44,Bronze,2022
+30,CUST-0030,Home Office,25-34,Silver,2024
+31,CUST-0031,Consumer,45-54,Platinum,2022
+32,CUST-0032,Consumer,55+,Silver,2024
+33,CUST-0033,Consumer,35-44,Bronze,2023
+34,CUST-0034,Consumer,45-54,Gold,2022
+35,CUST-0035,Corporate,25-34,Bronze,2024
+36,CUST-0036,Corporate,18-24,Gold,2025
+37,CUST-0037,Consumer,25-34,Bronze,2025
+38,CUST-0038,Home Office,55+,Bronze,2023
+39,CUST-0039,Consumer,25-34,Bronze,2022
+40,CUST-0040,Consumer,45-54,Platinum,2024
+41,CUST-0041,Home Office,25-34,Gold,2024
+42,CUST-0042,Corporate,18-24,Bronze,2024
+43,CUST-0043,Consumer,18-24,Platinum,2025
+44,CUST-0044,Consumer,35-44,Bronze,2025
+45,CUST-0045,Consumer,55+,Bronze,2024
+46,CUST-0046,Consumer,25-34,Bronze,2022
+47,CUST-0047,Corporate,35-44,Bronze,2024
+48,CUST-0048,Consumer,35-44,Gold,2024
+49,CUST-0049,Consumer,25-34,Bronze,2023
+50,CUST-0050,Consumer,55+,Silver,2023
+51,CUST-0051,Home Office,35-44,Bronze,2022
+52,CUST-0052,Consumer,55+,Silver,2024
+53,CUST-0053,Home Office,45-54,Gold,2022
+54,CUST-0054,Consumer,45-54,Gold,2023
+55,CUST-0055,Consumer,35-44,Silver,2023
+56,CUST-0056,Consumer,35-44,Silver,2025
+57,CUST-0057,Consumer,35-44,Bronze,2025
+58,CUST-0058,Consumer,35-44,Bronze,2022
+59,CUST-0059,Home Office,55+,Bronze,2022
+60,CUST-0060,Consumer,18-24,Bronze,2022
+61,CUST-0061,Consumer,35-44,Bronze,2024
+62,CUST-0062,Consumer,35-44,Bronze,2025
+63,CUST-0063,Home Office,25-34,Bronze,2023
+64,CUST-0064,Corporate,18-24,Silver,2023
+65,CUST-0065,Consumer,18-24,Bronze,2025
+66,CUST-0066,Consumer,45-54,Gold,2025
+67,CUST-0067,Home Office,35-44,Gold,2022
+68,CUST-0068,Consumer,45-54,Silver,2023
+69,CUST-0069,Consumer,18-24,Silver,2023
+70,CUST-0070,Consumer,25-34,Bronze,2023
+71,CUST-0071,Consumer,25-34,Bronze,2025
+72,CUST-0072,Home Office,25-34,Silver,2024
+73,CUST-0073,Home Office,35-44,Silver,2024
+74,CUST-0074,Consumer,25-34,Gold,2024
+75,CUST-0075,Home Office,18-24,Bronze,2024
+76,CUST-0076,Consumer,18-24,Platinum,2025
+77,CUST-0077,Home Office,45-54,Silver,2025
+78,CUST-0078,Consumer,18-24,Silver,2024
+79,CUST-0079,Consumer,25-34,Silver,2024
+80,CUST-0080,Corporate,25-34,Gold,2024
+81,CUST-0081,Home Office,18-24,Bronze,2024
+82,CUST-0082,Consumer,35-44,Gold,2023
+83,CUST-0083,Home Office,25-34,Gold,2023
+84,CUST-0084,Consumer,55+,Bronze,2023
+85,CUST-0085,Consumer,55+,Gold,2024
+86,CUST-0086,Consumer,55+,Bronze,2024
+87,CUST-0087,Home Office,35-44,Bronze,2022
+88,CUST-0088,Corporate,18-24,Silver,2023
+89,CUST-0090,Home Office,18-24,Gold,2025
+90,CUST-0091,Home Office,18-24,Bronze,2025
+91,CUST-0092,Corporate,18-24,Silver,2025
+92,CUST-0093,Consumer,35-44,Bronze,2022
+93,CUST-0094,Home Office,18-24,Silver,2022
+94,CUST-0095,Consumer,25-34,Silver,2025
+95,CUST-0096,Consumer,55+,Gold,2024
+96,CUST-0097,Corporate,25-34,Gold,2022
+97,CUST-0098,Consumer,35-44,Gold,2025
+98,CUST-0099,Consumer,25-34,Gold,2024
+99,CUST-0100,Home Office,18-24,Silver,2024
+100,CUST-0101,Consumer,25-34,Gold,2022
+101,CUST-0102,Consumer,25-34,Platinum,2024
+102,CUST-0103,Corporate,55+,Silver,2023
+103,CUST-0104,Corporate,35-44,Silver,2025
+104,CUST-0105,Consumer,25-34,Silver,2022
+105,CUST-0106,Consumer,25-34,Bronze,2023
+106,CUST-0107,Corporate,25-34,Silver,2023
+107,CUST-0108,Corporate,18-24,Bronze,2023
+108,CUST-0109,Consumer,35-44,Bronze,2024
+109,CUST-0110,Corporate,25-34,Silver,2024
+110,CUST-0111,Consumer,25-34,Silver,2024
+111,CUST-0112,Corporate,55+,Gold,2024
+112,CUST-0113,Consumer,45-54,Gold,2023
+113,CUST-0114,Consumer,45-54,Bronze,2022
+114,CUST-0115,Consumer,25-34,Bronze,2024
+115,CUST-0116,Consumer,45-54,Gold,2023
+116,CUST-0117,Consumer,25-34,Silver,2025
+117,CUST-0118,Home Office,25-34,Gold,2024
+118,CUST-0119,Corporate,18-24,Bronze,2023
+119,CUST-0120,Consumer,25-34,Bronze,2025
+120,CUST-0121,Home Office,55+,Silver,2022
+121,CUST-0122,Consumer,18-24,Bronze,2024
+122,CUST-0123,Consumer,25-34,Silver,2025
+123,CUST-0124,Consumer,25-34,Bronze,2023
+124,CUST-0125,Corporate,25-34,Silver,2025
+125,CUST-0126,Corporate,35-44,Silver,2024
+126,CUST-0127,Consumer,25-34,Bronze,2025
+127,CUST-0128,Consumer,45-54,Gold,2024
+128,CUST-0129,Home Office,25-34,Silver,2023
+129,CUST-0130,Consumer,25-34,Bronze,2025
+130,CUST-0131,Corporate,25-34,Bronze,2022
+131,CUST-0132,Home Office,25-34,Silver,2024
+132,CUST-0133,Consumer,35-44,Bronze,2025
+133,CUST-0134,Corporate,35-44,Silver,2025
+134,CUST-0135,Corporate,45-54,Platinum,2022
+135,CUST-0136,Corporate,35-44,Silver,2024
+136,CUST-0137,Home Office,35-44,Platinum,2024
+137,CUST-0138,Consumer,18-24,Bronze,2024
+138,CUST-0139,Consumer,55+,Platinum,2023
+139,CUST-0140,Corporate,35-44,Bronze,2025
+140,CUST-0141,Home Office,25-34,Gold,2022
+141,CUST-0142,Consumer,35-44,Silver,2024
+142,CUST-0143,Home Office,18-24,Gold,2023
+143,CUST-0144,Corporate,18-24,Gold,2024
+144,CUST-0145,Corporate,45-54,Bronze,2024
+145,CUST-0146,Consumer,25-34,Gold,2025
+146,CUST-0147,Consumer,25-34,Silver,2025
+147,CUST-0148,Consumer,25-34,Bronze,2024
+148,CUST-0149,Home Office,25-34,Platinum,2022
+149,CUST-0150,Corporate,35-44,Platinum,2024
+150,CUST-0151,Consumer,18-24,Platinum,2023
+151,CUST-0152,Consumer,18-24,Bronze,2023
+152,CUST-0153,Corporate,55+,Bronze,2024
+153,CUST-0154,Consumer,45-54,Bronze,2023
+154,CUST-0155,Consumer,35-44,Platinum,2024
+155,CUST-0156,Corporate,25-34,Bronze,2023
+156,CUST-0157,Consumer,35-44,Gold,2024
+157,CUST-0158,Corporate,25-34,Silver,2025
+158,CUST-0159,Corporate,45-54,Gold,2022
+159,CUST-0160,Corporate,35-44,Bronze,2025
+160,CUST-0161,Consumer,55+,Silver,2022
+161,CUST-0162,Consumer,18-24,Bronze,2023
+162,CUST-0163,Consumer,18-24,Bronze,2023
+163,CUST-0164,Consumer,25-34,Silver,2023
+164,CUST-0165,Consumer,18-24,Silver,2025
+165,CUST-0166,Consumer,25-34,Silver,2023
+166,CUST-0167,Consumer,25-34,Gold,2023
+167,CUST-0168,Consumer,35-44,Silver,2023
+168,CUST-0169,Consumer,25-34,Platinum,2024
+169,CUST-0170,Consumer,18-24,Bronze,2025
+170,CUST-0171,Consumer,18-24,Bronze,2024
+171,CUST-0172,Consumer,35-44,Silver,2025
+172,CUST-0173,Consumer,25-34,Gold,2024
+173,CUST-0174,Home Office,45-54,Bronze,2023
+174,CUST-0175,Corporate,45-54,Platinum,2023
+175,CUST-0176,Corporate,25-34,Silver,2023
+176,CUST-0177,Consumer,25-34,Bronze,2022
+177,CUST-0178,Consumer,35-44,Gold,2024
+178,CUST-0179,Consumer,18-24,Gold,2022
+179,CUST-0180,Corporate,35-44,Bronze,2025
+180,CUST-0181,Consumer,35-44,Bronze,2022
+181,CUST-0182,Home Office,35-44,Gold,2024
+182,CUST-0183,Consumer,25-34,Bronze,2024
+183,CUST-0184,Home Office,35-44,Bronze,2023
+184,CUST-0185,Home Office,35-44,Bronze,2023
+185,CUST-0186,Corporate,35-44,Gold,2024
+186,CUST-0187,Home Office,18-24,Silver,2024
+187,CUST-0188,Consumer,18-24,Silver,2025
+188,CUST-0189,Consumer,55+,Silver,2022
+189,CUST-0190,Consumer,45-54,Gold,2023
+190,CUST-0191,Consumer,25-34,Gold,2024
+191,CUST-0192,Corporate,45-54,Gold,2024
+192,CUST-0193,Consumer,45-54,Platinum,2022
+193,CUST-0194,Consumer,18-24,Gold,2025
+194,CUST-0195,Consumer,25-34,Gold,2023
+195,CUST-0196,Corporate,25-34,Silver,2024
+196,CUST-0197,Home Office,25-34,Silver,2023
+197,CUST-0198,Consumer,35-44,Bronze,2023
+198,CUST-0199,Home Office,35-44,Bronze,2025
+199,CUST-0200,Consumer,25-34,Bronze,2024
+200,CUST-0201,Consumer,25-34,Bronze,2025
+201,CUST-0202,Corporate,18-24,Silver,2023
+202,CUST-0203,Consumer,45-54,Gold,2025
+203,CUST-0204,Home Office,18-24,Platinum,2022
+204,CUST-0205,Consumer,45-54,Silver,2024
+205,CUST-0206,Consumer,25-34,Bronze,2022
+206,CUST-0207,Home Office,25-34,Silver,2023
+207,CUST-0208,Consumer,35-44,Gold,2023
+208,CUST-0209,Home Office,18-24,Bronze,2023
+209,CUST-0210,Home Office,25-34,Bronze,2023
+210,CUST-0211,Consumer,45-54,Gold,2023
+211,CUST-0212,Consumer,25-34,Bronze,2022
+212,CUST-0213,Home Office,35-44,Gold,2023
+213,CUST-0214,Consumer,25-34,Silver,2022
+214,CUST-0215,Consumer,55+,Platinum,2022
+215,CUST-0216,Corporate,25-34,Bronze,2022
+216,CUST-0217,Consumer,35-44,Platinum,2023
+217,CUST-0218,Consumer,25-34,Silver,2025
+218,CUST-0219,Home Office,25-34,Gold,2025
+219,CUST-0220,Consumer,25-34,Bronze,2024
+220,CUST-0221,Corporate,25-34,Gold,2025
+221,CUST-0222,Consumer,18-24,Silver,2025
+222,CUST-0223,Consumer,18-24,Bronze,2022
+223,CUST-0224,Corporate,55+,Bronze,2023
+224,CUST-0225,Corporate,35-44,Silver,2023
+225,CUST-0226,Home Office,25-34,Bronze,2024
+226,CUST-0227,Home Office,45-54,Bronze,2024
+227,CUST-0228,Home Office,35-44,Silver,2023
+228,CUST-0229,Home Office,25-34,Bronze,2024
+229,CUST-0230,Corporate,45-54,Silver,2023
+230,CUST-0231,Corporate,25-34,Bronze,2022
+231,CUST-0232,Consumer,35-44,Silver,2024
+232,CUST-0233,Consumer,35-44,Bronze,2025
+233,CUST-0234,Consumer,18-24,Silver,2023
+234,CUST-0235,Consumer,45-54,Bronze,2023
+235,CUST-0236,Consumer,55+,Gold,2024
+236,CUST-0237,Consumer,55+,Silver,2023
+237,CUST-0238,Corporate,25-34,Bronze,2025
+238,CUST-0239,Corporate,45-54,Silver,2023
+239,CUST-0240,Consumer,35-44,Silver,2023
+240,CUST-0241,Consumer,45-54,Platinum,2025
+241,CUST-0242,Corporate,35-44,Gold,2023
+242,CUST-0243,Consumer,25-34,Bronze,2023
+243,CUST-0244,Corporate,25-34,Silver,2025
+244,CUST-0245,Home Office,25-34,Bronze,2024
+245,CUST-0246,Home Office,35-44,Bronze,2022
+246,CUST-0247,Consumer,25-34,Platinum,2023
+247,CUST-0248,Corporate,55+,Platinum,2022
+248,CUST-0249,Consumer,45-54,Gold,2024
+249,CUST-0250,Consumer,25-34,Gold,2023
+250,CUST-0251,Corporate,35-44,Silver,2025
+251,CUST-0252,Home Office,18-24,Silver,2024
+252,CUST-0253,Home Office,25-34,Bronze,2022
+253,CUST-0254,Corporate,45-54,Bronze,2025
+254,CUST-0255,Home Office,35-44,Silver,2025
+255,CUST-0256,Consumer,18-24,Gold,2025
+256,CUST-0257,Consumer,18-24,Bronze,2022
+257,CUST-0258,Consumer,35-44,Silver,2022
+258,CUST-0259,Corporate,18-24,Gold,2025
+259,CUST-0260,Home Office,45-54,Silver,2022
+260,CUST-0261,Consumer,35-44,Gold,2024
+261,CUST-0262,Corporate,25-34,Silver,2023
+262,CUST-0263,Consumer,18-24,Gold,2022
+263,CUST-0264,Consumer,25-34,Gold,2025
+264,CUST-0265,Consumer,25-34,Silver,2025
+265,CUST-0266,Home Office,25-34,Gold,2023
+266,CUST-0267,Corporate,35-44,Bronze,2024
+267,CUST-0268,Home Office,18-24,Gold,2022
+268,CUST-0269,Corporate,25-34,Silver,2024
+269,CUST-0270,Home Office,25-34,Silver,2023
+270,CUST-0271,Consumer,35-44,Bronze,2022
+271,CUST-0272,Consumer,45-54,Bronze,2024
+272,CUST-0273,Consumer,25-34,Gold,2025
+273,CUST-0274,Consumer,35-44,Bronze,2022
+274,CUST-0275,Corporate,25-34,Bronze,2023
+275,CUST-0276,Consumer,45-54,Bronze,2023
+276,CUST-0277,Consumer,25-34,Bronze,2024
+277,CUST-0278,Consumer,55+,Gold,2022
+278,CUST-0279,Consumer,18-24,Bronze,2025
+279,CUST-0280,Corporate,35-44,Gold,2025
+280,CUST-0281,Consumer,55+,Silver,2024
+281,CUST-0282,Home Office,55+,Bronze,2023
+282,CUST-0283,Consumer,25-34,Platinum,2024
+283,CUST-0284,Consumer,25-34,Bronze,2022
+284,CUST-0285,Home Office,25-34,Silver,2023
+285,CUST-0286,Corporate,55+,Platinum,2023
+286,CUST-0287,Consumer,25-34,Silver,2024
+287,CUST-0288,Corporate,25-34,Bronze,2023
+288,CUST-0289,Consumer,25-34,Bronze,2023
+289,CUST-0290,Corporate,25-34,Gold,2025
+290,CUST-0291,Home Office,18-24,Silver,2025
+291,CUST-0292,Consumer,35-44,Platinum,2022
+292,CUST-0293,Consumer,18-24,Silver,2024
+293,CUST-0294,Home Office,25-34,Silver,2022
+294,CUST-0295,Corporate,25-34,Bronze,2024
+295,CUST-0296,Consumer,35-44,Bronze,2023
+296,CUST-0297,Consumer,45-54,Platinum,2022
+297,CUST-0298,Corporate,25-34,Gold,2022
+298,CUST-0299,Home Office,55+,Silver,2024
+299,CUST-0300,Consumer,25-34,Bronze,2022
+300,CUST-0301,Corporate,25-34,Gold,2025
+301,CUST-0302,Consumer,25-34,Silver,2024
+302,CUST-0303,Consumer,35-44,Silver,2022
+303,CUST-0304,Consumer,25-34,Silver,2022
+304,CUST-0305,Consumer,55+,Bronze,2023
+305,CUST-0306,Home Office,18-24,Platinum,2024
+306,CUST-0307,Home Office,25-34,Silver,2022
+307,CUST-0308,Consumer,55+,Platinum,2022
+308,CUST-0309,Corporate,18-24,Bronze,2025
+309,CUST-0310,Home Office,18-24,Bronze,2025
+310,CUST-0311,Consumer,35-44,Silver,2023
+311,CUST-0312,Consumer,55+,Bronze,2023
+312,CUST-0313,Consumer,18-24,Bronze,2025
+313,CUST-0314,Corporate,55+,Gold,2025
+314,CUST-0315,Home Office,35-44,Bronze,2024
+315,CUST-0316,Home Office,35-44,Platinum,2023
+316,CUST-0317,Consumer,25-34,Bronze,2022
+317,CUST-0318,Consumer,25-34,Gold,2025
+318,CUST-0319,Corporate,25-34,Bronze,2025
+319,CUST-0320,Consumer,55+,Silver,2025
+320,CUST-0321,Consumer,18-24,Bronze,2022
+321,CUST-0322,Corporate,35-44,Platinum,2024
+322,CUST-0323,Consumer,45-54,Gold,2025
+323,CUST-0324,Consumer,25-34,Bronze,2023
+324,CUST-0325,Home Office,35-44,Bronze,2022
+325,CUST-0326,Consumer,35-44,Silver,2023
+326,CUST-0327,Consumer,55+,Gold,2022
+327,CUST-0328,Consumer,35-44,Silver,2024
+328,CUST-0329,Consumer,25-34,Platinum,2023
+329,CUST-0330,Consumer,25-34,Silver,2024
+330,CUST-0331,Consumer,45-54,Platinum,2023
+331,CUST-0332,Consumer,35-44,Gold,2024
+332,CUST-0333,Consumer,35-44,Silver,2023
+333,CUST-0334,Corporate,55+,Silver,2023
+334,CUST-0335,Consumer,35-44,Gold,2023
+335,CUST-0336,Consumer,18-24,Gold,2022
+336,CUST-0337,Corporate,25-34,Gold,2022
+337,CUST-0338,Home Office,25-34,Bronze,2023
+338,CUST-0339,Consumer,35-44,Gold,2022
+339,CUST-0340,Consumer,18-24,Silver,2023
+340,CUST-0341,Consumer,35-44,Bronze,2022
+341,CUST-0342,Consumer,35-44,Gold,2025
+342,CUST-0343,Consumer,25-34,Gold,2022
+343,CUST-0344,Consumer,25-34,Bronze,2024
+344,CUST-0345,Consumer,25-34,Bronze,2023
+345,CUST-0346,Consumer,35-44,Bronze,2025
+346,CUST-0347,Consumer,55+,Silver,2024
+347,CUST-0348,Home Office,45-54,Platinum,2023
+348,CUST-0349,Consumer,25-34,Bronze,2023
+349,CUST-0350,Corporate,45-54,Silver,2022
+350,CUST-0351,Consumer,55+,Gold,2025
+351,CUST-0352,Home Office,25-34,Bronze,2023
+352,CUST-0353,Corporate,35-44,Platinum,2023
+353,CUST-0354,Consumer,18-24,Bronze,2025
+354,CUST-0355,Consumer,25-34,Gold,2022
+355,CUST-0356,Home Office,45-54,Bronze,2022
+356,CUST-0357,Corporate,25-34,Gold,2025
+357,CUST-0358,Consumer,25-34,Silver,2023
+358,CUST-0359,Corporate,45-54,Gold,2023
+359,CUST-0360,Consumer,55+,Silver,2022
+360,CUST-0361,Consumer,18-24,Silver,2023
+361,CUST-0362,Corporate,25-34,Bronze,2022
+362,CUST-0363,Consumer,35-44,Silver,2024
+363,CUST-0364,Home Office,25-34,Silver,2025
+364,CUST-0365,Consumer,18-24,Gold,2023
+365,CUST-0366,Consumer,25-34,Bronze,2023
+366,CUST-0367,Corporate,25-34,Platinum,2023
+367,CUST-0368,Consumer,55+,Bronze,2023
+368,CUST-0369,Consumer,18-24,Gold,2022
+369,CUST-0370,Corporate,25-34,Gold,2025
+370,CUST-0371,Home Office,18-24,Gold,2025
+371,CUST-0372,Consumer,35-44,Silver,2022
+372,CUST-0373,Corporate,25-34,Platinum,2025
+373,CUST-0374,Consumer,45-54,Gold,2024
+374,CUST-0375,Consumer,35-44,Bronze,2024
+375,CUST-0376,Corporate,45-54,Bronze,2025
+376,CUST-0377,Consumer,35-44,Gold,2022
+377,CUST-0378,Corporate,35-44,Platinum,2025
+378,CUST-0379,Home Office,25-34,Bronze,2025
+379,CUST-0380,Consumer,45-54,Silver,2023
+380,CUST-0381,Corporate,45-54,Bronze,2023
+381,CUST-0382,Corporate,35-44,Bronze,2024
+382,CUST-0383,Home Office,35-44,Bronze,2024
+383,CUST-0384,Consumer,25-34,Bronze,2025
+384,CUST-0385,Consumer,18-24,Bronze,2024
+385,CUST-0386,Consumer,35-44,Gold,2025
+386,CUST-0387,Consumer,25-34,Silver,2023
+387,CUST-0388,Consumer,35-44,Platinum,2024
+388,CUST-0389,Corporate,25-34,Silver,2024
+389,CUST-0390,Consumer,45-54,Gold,2023
+390,CUST-0391,Corporate,45-54,Bronze,2025
+391,CUST-0392,Consumer,25-34,Bronze,2022
+392,CUST-0393,Consumer,18-24,Bronze,2022
+393,CUST-0394,Home Office,35-44,Silver,2024
+394,CUST-0395,Home Office,35-44,Silver,2023
+395,CUST-0396,Consumer,25-34,Silver,2024
+396,CUST-0397,Consumer,45-54,Bronze,2023
+397,CUST-0398,Corporate,18-24,Gold,2024
+398,CUST-0399,Consumer,45-54,Bronze,2023
+399,CUST-0400,Corporate,35-44,Bronze,2024
+400,CUST-0401,Corporate,35-44,Silver,2024
+401,CUST-0402,Corporate,25-34,Bronze,2023
+402,CUST-0403,Consumer,35-44,Bronze,2023
+403,CUST-0404,Home Office,35-44,Silver,2023
+404,CUST-0405,Consumer,25-34,Silver,2024
+405,CUST-0406,Corporate,18-24,Gold,2024
+406,CUST-0407,Consumer,25-34,Platinum,2025
+407,CUST-0408,Consumer,25-34,Bronze,2022
+408,CUST-0409,Consumer,35-44,Silver,2022
+409,CUST-0410,Corporate,55+,Bronze,2022
+410,CUST-0411,Corporate,25-34,Bronze,2024
+411,CUST-0412,Consumer,35-44,Platinum,2024
+412,CUST-0413,Home Office,25-34,Platinum,2023
+413,CUST-0414,Consumer,55+,Silver,2025
+414,CUST-0415,Consumer,55+,Silver,2023
+415,CUST-0416,Consumer,25-34,Gold,2023
+416,CUST-0417,Home Office,45-54,Platinum,2023
+417,CUST-0418,Consumer,35-44,Silver,2024
+418,CUST-0419,Corporate,25-34,Silver,2023
+419,CUST-0420,Consumer,45-54,Bronze,2023
+420,CUST-0421,Consumer,18-24,Gold,2023
+421,CUST-0422,Consumer,25-34,Silver,2022
+422,CUST-0423,Consumer,45-54,Silver,2022
+423,CUST-0424,Corporate,25-34,Silver,2022
+424,CUST-0425,Home Office,25-34,Gold,2025
+425,CUST-0426,Consumer,25-34,Bronze,2024
+426,CUST-0427,Corporate,25-34,Silver,2023
+427,CUST-0428,Consumer,25-34,Bronze,2022
+428,CUST-0429,Consumer,25-34,Gold,2024
+429,CUST-0430,Corporate,45-54,Gold,2024
+430,CUST-0431,Consumer,25-34,Silver,2022
+431,CUST-0432,Consumer,25-34,Silver,2022
+432,CUST-0433,Home Office,55+,Platinum,2022
+433,CUST-0434,Home Office,18-24,Platinum,2024
+434,CUST-0435,Home Office,35-44,Platinum,2022
+435,CUST-0436,Home Office,35-44,Silver,2023
+436,CUST-0437,Corporate,18-24,Bronze,2024
+437,CUST-0438,Home Office,35-44,Silver,2023
+438,CUST-0439,Home Office,25-34,Gold,2023
+439,CUST-0440,Consumer,35-44,Platinum,2023
+440,CUST-0441,Home Office,25-34,Bronze,2024
+441,CUST-0442,Home Office,35-44,Bronze,2025
+442,CUST-0443,Consumer,25-34,Bronze,2022
+443,CUST-0444,Consumer,25-34,Gold,2023
+444,CUST-0445,Home Office,25-34,Silver,2025
+445,CUST-0446,Corporate,45-54,Bronze,2023
+446,CUST-0447,Consumer,18-24,Bronze,2023
+447,CUST-0448,Consumer,25-34,Silver,2024
+448,CUST-0449,Consumer,25-34,Bronze,2024
+449,CUST-0450,Consumer,25-34,Bronze,2023
+450,CUST-0451,Consumer,35-44,Gold,2024
+451,CUST-0452,Consumer,25-34,Silver,2023
+452,CUST-0453,Consumer,18-24,Gold,2024
+453,CUST-0454,Corporate,45-54,Bronze,2024
+454,CUST-0455,Home Office,25-34,Platinum,2024
+455,CUST-0456,Consumer,55+,Bronze,2022
+456,CUST-0457,Consumer,25-34,Gold,2025
+457,CUST-0458,Consumer,18-24,Bronze,2025
+458,CUST-0459,Consumer,25-34,Silver,2025
+459,CUST-0460,Consumer,25-34,Platinum,2024
+460,CUST-0461,Home Office,45-54,Silver,2023
+461,CUST-0462,Consumer,25-34,Platinum,2023
+462,CUST-0463,Consumer,35-44,Bronze,2022
+463,CUST-0464,Corporate,25-34,Bronze,2023
+464,CUST-0465,Corporate,45-54,Silver,2024
+465,CUST-0466,Consumer,25-34,Platinum,2022
+466,CUST-0467,Consumer,35-44,Bronze,2022
+467,CUST-0468,Home Office,35-44,Platinum,2024
+468,CUST-0469,Corporate,25-34,Platinum,2024
+469,CUST-0470,Consumer,35-44,Bronze,2022
+470,CUST-0471,Home Office,18-24,Bronze,2023
+471,CUST-0472,Consumer,25-34,Bronze,2022
+472,CUST-0473,Consumer,25-34,Bronze,2022
+473,CUST-0474,Consumer,35-44,Bronze,2025
+474,CUST-0475,Home Office,25-34,Silver,2024
+475,CUST-0476,Corporate,45-54,Gold,2023
+476,CUST-0477,Corporate,55+,Gold,2022
+477,CUST-0478,Home Office,18-24,Gold,2024
+478,CUST-0479,Consumer,35-44,Gold,2025
+479,CUST-0480,Consumer,25-34,Bronze,2022
+480,CUST-0481,Consumer,25-34,Bronze,2025
+481,CUST-0482,Consumer,25-34,Gold,2023
+482,CUST-0483,Consumer,35-44,Silver,2022
+483,CUST-0484,Consumer,25-34,Silver,2025
+484,CUST-0485,Consumer,55+,Platinum,2025
+485,CUST-0486,Consumer,25-34,Silver,2025
+486,CUST-0487,Corporate,18-24,Bronze,2024
+487,CUST-0488,Corporate,35-44,Bronze,2025
+488,CUST-0489,Consumer,35-44,Silver,2022
+489,CUST-0490,Home Office,25-34,Gold,2023
+490,CUST-0491,Corporate,25-34,Gold,2022
+491,CUST-0492,Home Office,45-54,Silver,2023
+492,CUST-0493,Home Office,55+,Bronze,2025
+493,CUST-0494,Consumer,25-34,Bronze,2023
+494,CUST-0495,Consumer,35-44,Gold,2022
+495,CUST-0496,Consumer,25-34,Silver,2024
+496,CUST-0497,Consumer,45-54,Platinum,2022
+497,CUST-0498,Consumer,35-44,Bronze,2023
+498,CUST-0499,Consumer,25-34,Bronze,2022
+499,CUST-0500,Consumer,25-34,Silver,2023
+500,CUST-0501,Consumer,35-44,Gold,2025
+501,CUST-0502,Consumer,45-54,Platinum,2022
+502,CUST-0503,Consumer,25-34,Silver,2022
+503,CUST-0504,Corporate,35-44,Bronze,2024
+504,CUST-0505,Corporate,35-44,Gold,2024
+505,CUST-0506,Home Office,18-24,Gold,2024
+506,CUST-0507,Consumer,25-34,Gold,2022
+507,CUST-0508,Consumer,25-34,Gold,2022
+508,CUST-0509,Home Office,25-34,Gold,2025
+509,CUST-0510,Corporate,25-34,Silver,2023
+510,CUST-0511,Consumer,18-24,Gold,2024
+511,CUST-0512,Home Office,25-34,Gold,2023
+512,CUST-0513,Consumer,25-34,Bronze,2024
+513,CUST-0514,Home Office,18-24,Platinum,2023
+514,CUST-0515,Consumer,25-34,Bronze,2024
+515,CUST-0516,Consumer,18-24,Platinum,2022
+516,CUST-0517,Consumer,55+,Bronze,2023
+517,CUST-0518,Consumer,25-34,Silver,2024
+518,CUST-0519,Consumer,25-34,Gold,2024
+519,CUST-0520,Home Office,35-44,Bronze,2022
+520,CUST-0521,Consumer,25-34,Bronze,2024
+521,CUST-0522,Consumer,45-54,Gold,2022
+522,CUST-0523,Consumer,25-34,Bronze,2024
+523,CUST-0524,Consumer,25-34,Gold,2024
+524,CUST-0525,Home Office,18-24,Bronze,2023
+525,CUST-0526,Home Office,35-44,Silver,2023
+526,CUST-0527,Consumer,25-34,Bronze,2023
+527,CUST-0528,Consumer,25-34,Bronze,2022
+528,CUST-0529,Home Office,35-44,Silver,2025
+529,CUST-0530,Consumer,18-24,Bronze,2022
+530,CUST-0531,Corporate,35-44,Platinum,2022
+531,CUST-0532,Corporate,25-34,Gold,2022
+532,CUST-0533,Corporate,25-34,Platinum,2022
+533,CUST-0534,Corporate,45-54,Silver,2024
+534,CUST-0535,Home Office,35-44,Gold,2023
+535,CUST-0536,Consumer,35-44,Platinum,2025
+536,CUST-0537,Consumer,18-24,Silver,2023
+537,CUST-0538,Consumer,55+,Bronze,2022
+538,CUST-0539,Consumer,45-54,Gold,2024
+539,CUST-0540,Consumer,35-44,Silver,2024
+540,CUST-0541,Home Office,25-34,Gold,2024
+541,CUST-0542,Home Office,35-44,Silver,2023
+542,CUST-0543,Corporate,25-34,Platinum,2024
+543,CUST-0544,Consumer,18-24,Silver,2023
+544,CUST-0545,Corporate,35-44,Silver,2024
+545,CUST-0546,Corporate,35-44,Silver,2024
+546,CUST-0547,Consumer,45-54,Bronze,2024
+547,CUST-0548,Consumer,25-34,Silver,2024
+548,CUST-0549,Home Office,25-34,Silver,2023
+549,CUST-0550,Home Office,35-44,Gold,2023
+550,CUST-0551,Consumer,25-34,Bronze,2025
+551,CUST-0552,Consumer,18-24,Bronze,2023
+552,CUST-0553,Home Office,45-54,Bronze,2022
+553,CUST-0554,Corporate,25-34,Platinum,2022
+554,CUST-0555,Home Office,35-44,Gold,2023
+555,CUST-0556,Home Office,18-24,Silver,2024
+556,CUST-0557,Home Office,18-24,Gold,2025
+557,CUST-0558,Home Office,35-44,Silver,2023
+558,CUST-0559,Consumer,25-34,Bronze,2025
+559,CUST-0560,Consumer,35-44,Bronze,2023
+560,CUST-0561,Consumer,35-44,Silver,2025
+561,CUST-0562,Consumer,45-54,Platinum,2025
+562,CUST-0563,Corporate,35-44,Silver,2022
+563,CUST-0564,Home Office,45-54,Silver,2023
+564,CUST-0565,Consumer,25-34,Silver,2023
+565,CUST-0566,Consumer,25-34,Silver,2025
+566,CUST-0567,Consumer,35-44,Bronze,2023
+567,CUST-0568,Corporate,25-34,Platinum,2024
+568,CUST-0569,Consumer,18-24,Bronze,2024
+569,CUST-0570,Corporate,35-44,Gold,2024
+570,CUST-0571,Consumer,35-44,Bronze,2025
+571,CUST-0572,Consumer,35-44,Silver,2025
+572,CUST-0573,Consumer,45-54,Silver,2022
+573,CUST-0574,Home Office,45-54,Bronze,2022
+574,CUST-0575,Consumer,25-34,Bronze,2022
+575,CUST-0576,Consumer,35-44,Silver,2025
+576,CUST-0577,Corporate,45-54,Bronze,2022
+577,CUST-0578,Consumer,55+,Platinum,2023
+578,CUST-0579,Corporate,18-24,Silver,2022
+579,CUST-0580,Corporate,35-44,Bronze,2023
+580,CUST-0581,Home Office,35-44,Gold,2023
+581,CUST-0582,Consumer,45-54,Bronze,2025
+582,CUST-0583,Home Office,25-34,Gold,2025
+583,CUST-0584,Corporate,35-44,Silver,2023
+584,CUST-0585,Consumer,25-34,Bronze,2025
+585,CUST-0586,Corporate,25-34,Silver,2023
+586,CUST-0587,Consumer,35-44,Gold,2024
+587,CUST-0588,Corporate,25-34,Gold,2025
+588,CUST-0589,Corporate,45-54,Gold,2025
+589,CUST-0590,Consumer,35-44,Gold,2023
+590,CUST-0591,Home Office,18-24,Bronze,2023
+591,CUST-0592,Home Office,25-34,Bronze,2023
+592,CUST-0593,Consumer,18-24,Gold,2024
+593,CUST-0594,Consumer,25-34,Silver,2023
+594,CUST-0595,Consumer,25-34,Silver,2025
+595,CUST-0596,Corporate,45-54,Bronze,2025
+596,CUST-0597,Consumer,35-44,Silver,2023
+597,CUST-0598,Corporate,35-44,Bronze,2025
+598,CUST-0599,Consumer,45-54,Gold,2022
+599,CUST-0600,Home Office,25-34,Bronze,2025

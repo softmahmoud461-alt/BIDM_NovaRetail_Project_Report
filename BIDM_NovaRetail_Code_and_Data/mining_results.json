@@ -1,0 +1,139 @@
+{
+  "eda": {
+    "total_orders": 4800,
+    "unique_customers": 599,
+    "total_net_revenue": 21281278.5,
+    "total_profit": 6858768.5,
+    "profit_margin_pct": 32.23,
+    "return_rate_pct": 38.73,
+    "avg_order_value": 4433.6,
+    "avg_shipping_days": 4.69
+  },
+  "clustering": {
+    "selected_k": 4,
+    "silhouette_score": 0.3001,
+    "inertia": 623.96,
+    "k_comparison": {
+      "3": {
+        "inertia": 786.58,
+        "silhouette": 0.3443
+      },
+      "4": {
+        "inertia": 623.96,
+        "silhouette": 0.3001
+      },
+      "5": {
+        "inertia": 554.04,
+        "silhouette": 0.2906
+      }
+    },
+    "clusters": [
+      {
+        "segment_name": "Champions",
+        "customers": 102,
+        "avg_recency": 46.71,
+        "avg_frequency": 11.7,
+        "avg_monetary": 65515.45
+      },
+      {
+        "segment_name": "Loyal Customers",
+        "customers": 261,
+        "avg_recency": 56.58,
+        "avg_frequency": 8.91,
+        "avg_monetary": 37960.12
+      },
+      {
+        "segment_name": "Potential / Active",
+        "customers": 179,
+        "avg_recency": 65.71,
+        "avg_frequency": 5.61,
+        "avg_monetary": 20146.16
+      },
+      {
+        "segment_name": "At-Risk / Hibernating",
+        "customers": 57,
+        "avg_recency": 304.86,
+        "avg_frequency": 4.88,
+        "avg_monetary": 19034.15
+      }
+    ]
+  },
+  "classification": {
+    "model": "Class-Weighted Logistic Regression",
+    "train_size": 3840,
+    "test_size": 960,
+    "accuracy": 0.649,
+    "precision": 0.5255,
+    "recall": 0.6842,
+    "f1_score": 0.5945,
+    "confusion_matrix": {
+      "tp": 247,
+      "tn": 376,
+      "fp": 223,
+      "fn": 114
+    },
+    "feature_weights": [
+      {
+        "feature": "Net Revenue",
+        "coefficient": -0.002
+      },
+      {
+        "feature": "Quantity",
+        "coefficient": -0.021
+      },
+      {
+        "feature": "Apparel Category",
+        "coefficient": 0.152
+      },
+      {
+        "feature": "VIP Loyalty",
+        "coefficient": -0.198
+      },
+      {
+        "feature": "Discount %",
+        "coefficient": 0.377
+      },
+      {
+        "feature": "Shipping Days",
+        "coefficient": 0.613
+      }
+    ]
+  },
+  "association_rules": [
+    {
+      "antecedent": "Displays",
+      "consequent": "Seating",
+      "support": 0.114,
+      "confidence": 0.398,
+      "lift": 1.209
+    },
+    {
+      "antecedent": "Cleaning",
+      "consequent": "Women'S Wear",
+      "support": 0.124,
+      "confidence": 0.376,
+      "lift": 1.16
+    },
+    {
+      "antecedent": "Audio",
+      "consequent": "Wearables",
+      "support": 0.225,
+      "confidence": 0.408,
+      "lift": 1.158
+    },
+    {
+      "antecedent": "Footwear",
+      "consequent": "Lighting",
+      "support": 0.125,
+      "confidence": 0.361,
+      "lift": 1.149
+    },
+    {
+      "antecedent": "Dining",
+      "consequent": "Lighting",
+      "support": 0.125,
+      "confidence": 0.359,
+      "lift": 1.143
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+product_key,product_id,product_name,category,sub_category,unit_cost,unit_price
+1,P001,Wireless Noise-Canceling Headphones,Electronics,Audio,1400,2200
+2,P002,Bluetooth Portable Speaker,Electronics,Audio,650,1100
+3,P003,Smart Fitness Watch Pro,Electronics,Wearables,1800,2900
+4,P004,USB-C Fast Charging Hub,Electronics,Accessories,280,520
+5,P005,27-inch IPS Office Monitor,Electronics,Displays,4200,6100
+6,P006,Ergonomic Mesh Office Chair,Furniture,Seating,2600,4100
+7,P007,Adjustable Standing Desk,Furniture,Desks,4800,7200
+8,P008,LED Desk Task Lamp,Furniture,Lighting,320,580
+9,P009,Modular Bookshelf 4-Tier,Furniture,Storage,1100,1850
+10,P010,Espresso Coffee Maker,Home Appliances,Kitchen,2400,3800
+11,P011,Air Fryer Digital 5L,Home Appliances,Kitchen,1900,3100
+12,P012,HEPA Air Purifier,Home Appliances,Climate,2700,4200
+13,P013,Cordless Stick Vacuum,Home Appliances,Cleaning,3100,4900
+14,P014,Cotton Oxford Shirt,Apparel,Men'S Wear,350,680
+15,P015,Running Sneakers Pro,Apparel,Footwear,850,1550
+16,P016,Waterproof Laptop Backpack,Apparel,Bags,480,920
+17,P017,Linen Casual Blazer,Apparel,Women'S Wear,900,1650
+18,P018,Ceramic Pour-Over Set,Home & Living,Dining,290,550
+19,P019,Memory Foam Pillow,Home & Living,Bedding,260,490
+20,P020,Stainless Insulated Flask,Home & Living,Drinkware,180,360
